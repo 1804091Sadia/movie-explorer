@@ -120,6 +120,10 @@ The application is designed to work across:
 * 💻 Laptops
 * 🖥️ Desktop screens
 
+## 📄 License
+
+Released under the [MIT License](LICENSE). Show data comes from the [TVMaze API](https://www.tvmaze.com/api), which has its own terms.
+
 ## 👩‍💻 Author
 
 **Sadia Islam Nova**
